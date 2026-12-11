@@ -3,5 +3,11 @@ name = "python-ml-v3"
 version = "0.1.0"
 requires-python = ">=3.9"
 dependencies = [
+    "pandas>=2.3.3",
     "rich>=15.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.31.0",
 ]
